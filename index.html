@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-wrapper">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter City Name..."
+            autocomplete="off">
+
+            <button id="search-btn">
+                Search
+            </button>
+        </div>
+
+        <div class="weather-card" id="weather-info" style="display: none;">
+            <h2  id="city-name"> Johannesburg</h2>
+            <p id="date">Tuesday, 7 April</p>
+
+            <div class="main-weather">
+                <img src="weather.png" id="weather-icon" alt="">
+                <h1 id="temp">22C</h1>
+                <p id="description">Partly Cloudy</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span>Humidity</span>
+                    <p id="humidity">45%</p>
+                </div>
+
+                <div class="detail-item">
+                    <span>Wind</span>
+                    <p id="wind">12 km/h</p>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.weather-wrapper{
+    max-width: 400px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.search-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.weather-card{
+    background: rgba(255,   255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+}
